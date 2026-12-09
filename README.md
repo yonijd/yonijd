@@ -16,4 +16,5 @@ Publico herramientas livianas en funcionamiento que uso en mi día a día para e
 
 ### Investigación
 * [umbral](https://github.com/yonijd/umbral) — Metodología en 4 etapas para auditar la intuición de un producto, en modo manual y WAIO (en construcción, v0.1.0).
+* [WAIO / papers](https://github.com/yonijd/WAIO/tree/main/papers) — Informes técnicos sobre fallas de seguridad en contexto pasivo (hijacking y conflicto de contexto), sistemas de inyección (PCIS) y arquitectura para agentes autónomos (en español, inglés y chino).
 * **DEV Community:** [dev.to/yonijd](https://dev.to/yonijd) — Auditorías empíricas sobre *Passive Context Architecture (PCA)*, *Reverse Prompt Injection* y orquestación local de IA.
